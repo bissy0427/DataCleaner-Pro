@@ -1,0 +1,23 @@
+# Core Data Processing
+pandas
+numpy
+
+# UI
+streamlit
+
+# Excel Support
+openpyxl
+xlrd
+
+# Large Dataset Support
+polars
+pyarrow
+
+# Data Cleaning & Validation
+scikit-learn
+
+# Reporting
+reportlab
+
+# System Monitoring
+psutil

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Generated Files
+cleaned_data/*
+reports/*
+
+# Keep folders
+!cleaned_data/.gitkeep
+!reports/.gitkeep
